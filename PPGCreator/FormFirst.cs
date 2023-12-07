@@ -15,7 +15,19 @@ namespace PPGCreator
         public FormFirst()
         {
             InitializeComponent();
+            Start();
         }
+
+        public async void Start()
+        {
+            await Task.Delay(10);
+            int x = Cursor.Position.X; int y = Cursor.Position.Y;
+            int x_ = this.Size.Width; int y_ = this.Size.Height;
+            this.Location = new Point(x-(int)Math.Round((double)(x_/2)),y-(int)Math.Round((double)(y_/2)));
+            this.BringToFront();
+            PPGCreator.Base.SetFormBorderMoveble(this);
+        }
+
         private void button_about_Click(object sender, EventArgs e)
         {
             PPGCreator.FFButtons.FormFirstButtons.About();

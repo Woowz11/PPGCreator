@@ -15,6 +15,7 @@ namespace PPGCreator
         public About_Form()
         {
             InitializeComponent();
+            PPGCreator.Base.SetFormBorderMoveble(this);
         }
     }
 }

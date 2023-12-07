@@ -67,6 +67,13 @@
     <Compile Include="About_Form.Designer.cs">
       <DependentUpon>About_Form.cs</DependentUpon>
     </Compile>
+    <Compile Include="Account_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Account_Form.Designer.cs">
+      <DependentUpon>Account_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Base.cs" />
     <Compile Include="FormFirstButtons.cs" />
     <Compile Include="FormFirst.cs">
       <SubType>Form</SubType>
@@ -74,10 +81,15 @@
     <Compile Include="FormFirst.Designer.cs">
       <DependentUpon>FormFirst.cs</DependentUpon>
     </Compile>
+    <Compile Include="MAIN\Account_MAIN.cs" />
+    <Compile Include="MAIN\Filework.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="About_Form.resx">
       <DependentUpon>About_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Account_Form.resx">
+      <DependentUpon>Account_Form.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormFirst.resx">
       <DependentUpon>FormFirst.cs</DependentUpon>
@@ -115,6 +127,9 @@
       <ProductName>.NET Framework 3.5 SP1</ProductName>
       <Install>false</Install>
     </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Data\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -10,3 +10,4 @@ F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.Core
 F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.exe
 F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.pdb
 F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.About_Form.resources
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.Account_Form.resources
