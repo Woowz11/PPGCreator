@@ -1,0 +1,11 @@
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\bin\Debug\PPGCreator.exe.config
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\bin\Debug\PPGCreator.exe
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\bin\Debug\PPGCreator.pdb
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.AssemblyReference.cache
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.SuggestedBindingRedirects.cache
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.FormFirst.resources
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.Properties.Resources.resources
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.GenerateResource.cache
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.CoreCompileInputs.cache
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.exe
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.pdb

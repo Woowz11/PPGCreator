@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PPGCreator", "PPGCreator.csproj", "{319B4717-A073-4160-B214-D4753BC35DF3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+		Description = People Playground Modifications Editor
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{319B4717-A073-4160-B214-D4753BC35DF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{319B4717-A073-4160-B214-D4753BC35DF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{319B4717-A073-4160-B214-D4753BC35DF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{319B4717-A073-4160-B214-D4753BC35DF3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B91346DE-26CB-4CFC-8597-BCF4C8B29145}
+	EndGlobalSection
+EndGlobal
