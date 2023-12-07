@@ -9,3 +9,4 @@ F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.Gene
 F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.csproj.CoreCompileInputs.cache
 F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.exe
 F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.pdb
+F:\c#_projects\ppgcreator\PPGCreator\PPGCreator\obj\Debug\PPGCreator.About_Form.resources
