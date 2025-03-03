@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -26,6 +27,9 @@ namespace PPGCreator
             this.Location = new Point(x-(int)Math.Round((double)(x_/2)),y-(int)Math.Round((double)(y_/2)));
             this.BringToFront();
             PPGCreator.Base.SetFormBorderMoveble(this);
+
+            Version version = Assembly.GetExecutingAssembly().GetName().Version;
+            this.Text = this.Text + " (" + version.Major + "." + version.Minor + "." + version.Build + ")";
         }
 
         private void button_about_Click(object sender, EventArgs e)
